@@ -1,0 +1,13 @@
+[project]
+name = "jakarta-pm25-forecast"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "numpy>=2.0",
+    "scikit-learn>=1.5",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,361 @@
+{
+  "limit": 55,
+  "test_rows": 2387,
+  "per_year": [
+    {
+      "year": 2019,
+      "train_rows": 914,
+      "test_rows": 654,
+      "same as today": {
+        "mae": 14.211009174311927,
+        "limit_days": 219,
+        "caught": 157,
+        "false_alarms": 61
+      },
+      "monthly average": {
+        "mae": 21.368569306736003,
+        "limit_days": 219,
+        "caught": 87,
+        "false_alarms": 89
+      },
+      "boosted trees, air only": {
+        "mae": 22.10675033408842,
+        "limit_days": 219,
+        "caught": 109,
+        "false_alarms": 68
+      },
+      "boosted trees, air + weather": {
+        "mae": 27.261942736126866,
+        "limit_days": 219,
+        "caught": 134,
+        "false_alarms": 92
+      },
+      "ridge, air only": {
+        "mae": 13.012088629948513,
+        "limit_days": 219,
+        "caught": 146,
+        "false_alarms": 45
+      },
+      "ridge, air + weather": {
+        "mae": 14.159312827768579,
+        "limit_days": 219,
+        "caught": 141,
+        "false_alarms": 67
+      }
+    },
+    {
+      "year": 2020,
+      "train_rows": 1568,
+      "test_rows": 579,
+      "same as today": {
+        "mae": 10.360103626943005,
+        "limit_days": 78,
+        "caught": 33,
+        "false_alarms": 50
+      },
+      "monthly average": {
+        "mae": 17.649793530516103,
+        "limit_days": 78,
+        "caught": 33,
+        "false_alarms": 173
+      },
+      "boosted trees, air only": {
+        "mae": 10.766072244236653,
+        "limit_days": 78,
+        "caught": 32,
+        "false_alarms": 45
+      },
+      "boosted trees, air + weather": {
+        "mae": 11.115335079150496,
+        "limit_days": 78,
+        "caught": 28,
+        "false_alarms": 36
+      },
+      "ridge, air only": {
+        "mae": 10.732372863400034,
+        "limit_days": 78,
+        "caught": 43,
+        "false_alarms": 56
+      },
+      "ridge, air + weather": {
+        "mae": 9.731346724408187,
+        "limit_days": 78,
+        "caught": 36,
+        "false_alarms": 32
+      }
+    },
+    {
+      "year": 2021,
+      "train_rows": 2147,
+      "test_rows": 492,
+      "same as today": {
+        "mae": 17.52215447154472,
+        "limit_days": 51,
+        "caught": 18,
+        "false_alarms": 28
+      },
+      "monthly average": {
+        "mae": 20.152759966762268,
+        "limit_days": 51,
+        "caught": 27,
+        "false_alarms": 74
+      },
+      "boosted trees, air only": {
+        "mae": 15.667940968499249,
+        "limit_days": 51,
+        "caught": 18,
+        "false_alarms": 26
+      },
+      "boosted trees, air + weather": {
+        "mae": 15.576700814962281,
+        "limit_days": 51,
+        "caught": 26,
+        "false_alarms": 30
+      },
+      "ridge, air only": {
+        "mae": 16.146253749344126,
+        "limit_days": 51,
+        "caught": 22,
+        "false_alarms": 27
+      },
+      "ridge, air + weather": {
+        "mae": 15.341322472011049,
+        "limit_days": 51,
+        "caught": 18,
+        "false_alarms": 21
+      }
+    },
+    {
+      "year": 2022,
+      "train_rows": 2639,
+      "test_rows": 185,
+      "same as today": {
+        "mae": 11.616216216216216,
+        "limit_days": 4,
+        "caught": 0,
+        "false_alarms": 6
+      },
+      "monthly average": {
+        "mae": 17.938985761817587,
+        "limit_days": 4,
+        "caught": 0,
+        "false_alarms": 23
+      },
+      "boosted trees, air only": {
+        "mae": 12.95934016726927,
+        "limit_days": 4,
+        "caught": 0,
+        "false_alarms": 8
+      },
+      "boosted trees, air + weather": {
+        "mae": 12.067586551222453,
+        "limit_days": 4,
+        "caught": 0,
+        "false_alarms": 5
+      },
+      "ridge, air only": {
+        "mae": 12.303443541123523,
+        "limit_days": 4,
+        "caught": 0,
+        "false_alarms": 4
+      },
+      "ridge, air + weather": {
+        "mae": 11.77936448710182,
+        "limit_days": 4,
+        "caught": 0,
+        "false_alarms": 5
+      }
+    },
+    {
+      "year": 2023,
+      "train_rows": 2826,
+      "test_rows": 138,
+      "same as today": {
+        "mae": 9.902173913043478,
+        "limit_days": 17,
+        "caught": 3,
+        "false_alarms": 14
+      },
+      "monthly average": {
+        "mae": 12.504681039943296,
+        "limit_days": 17,
+        "caught": 6,
+        "false_alarms": 36
+      },
+      "boosted trees, air only": {
+        "mae": 10.73449531802529,
+        "limit_days": 17,
+        "caught": 1,
+        "false_alarms": 13
+      },
+      "boosted trees, air + weather": {
+        "mae": 11.242097149695876,
+        "limit_days": 17,
+        "caught": 7,
+        "false_alarms": 23
+      },
+      "ridge, air only": {
+        "mae": 9.000782405225454,
+        "limit_days": 17,
+        "caught": 2,
+        "false_alarms": 12
+      },
+      "ridge, air + weather": {
+        "mae": 9.057996451012414,
+        "limit_days": 17,
+        "caught": 4,
+        "false_alarms": 20
+      }
+    },
+    {
+      "year": 2024,
+      "train_rows": 2963,
+      "test_rows": 70,
+      "same as today": {
+        "mae": 7.752857142857142,
+        "limit_days": 0,
+        "caught": 0,
+        "false_alarms": 3
+      },
+      "monthly average": {
+        "mae": 9.141559516607645,
+        "limit_days": 0,
+        "caught": 0,
+        "false_alarms": 1
+      },
+      "boosted trees, air only": {
+        "mae": 8.68335558993571,
+        "limit_days": 0,
+        "caught": 0,
+        "false_alarms": 3
+      },
+      "boosted trees, air + weather": {
+        "mae": 6.695439810178028,
+        "limit_days": 0,
+        "caught": 0,
+        "false_alarms": 2
+      },
+      "ridge, air only": {
+        "mae": 7.917646680142652,
+        "limit_days": 0,
+        "caught": 0,
+        "false_alarms": 2
+      },
+      "ridge, air + weather": {
+        "mae": 6.767123124199518,
+        "limit_days": 0,
+        "caught": 0,
+        "false_alarms": 2
+      }
+    },
+    {
+      "year": 2025,
+      "train_rows": 3034,
+      "test_rows": 269,
+      "same as today": {
+        "mae": 8.585873605947954,
+        "limit_days": 15,
+        "caught": 4,
+        "false_alarms": 11
+      },
+      "monthly average": {
+        "mae": 15.876226227968504,
+        "limit_days": 15,
+        "caught": 5,
+        "false_alarms": 86
+      },
+      "boosted trees, air only": {
+        "mae": 8.586196403846172,
+        "limit_days": 15,
+        "caught": 2,
+        "false_alarms": 5
+      },
+      "boosted trees, air + weather": {
+        "mae": 10.484543720964716,
+        "limit_days": 15,
+        "caught": 10,
+        "false_alarms": 28
+      },
+      "ridge, air only": {
+        "mae": 9.900398815167069,
+        "limit_days": 15,
+        "caught": 8,
+        "false_alarms": 11
+      },
+      "ridge, air + weather": {
+        "mae": 11.025243986696873,
+        "limit_days": 15,
+        "caught": 10,
+        "false_alarms": 23
+      }
+    }
+  ],
+  "overall": {
+    "same as today": {
+      "mae": 12.68588186007541,
+      "limit_days": 384,
+      "caught": 215,
+      "false_alarms": 173,
+      "gain_vs_today": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      }
+    },
+    "monthly average": {
+      "mae": 18.460161313513073,
+      "limit_days": 384,
+      "caught": 158,
+      "false_alarms": 482,
+      "gain_vs_today": {
+        "mean": -5.774279453437662,
+        "low": -7.227189267171307,
+        "high": -4.373301261196663
+      }
+    },
+    "boosted trees, air only": {
+      "mae": 14.745017810293636,
+      "limit_days": 384,
+      "caught": 162,
+      "false_alarms": 168,
+      "gain_vs_today": {
+        "mean": -2.0591359502182245,
+        "low": -3.2085569374281704,
+        "high": -0.969524660447179
+      }
+    },
+    "boosted trees, air + weather": {
+      "mae": 16.339238511731338,
+      "limit_days": 384,
+      "caught": 205,
+      "false_alarms": 216,
+      "gain_vs_today": {
+        "mean": -3.6533566516559306,
+        "low": -5.563177500407384,
+        "high": -1.945401484059989
+      }
+    },
+    "ridge, air only": {
+      "mae": 12.318221312313009,
+      "limit_days": 384,
+      "caught": 221,
+      "false_alarms": 157,
+      "gain_vs_today": {
+        "mean": 0.36766054776240065,
+        "low": -0.21284519417957048,
+        "high": 0.9802190305742103
+      }
+    },
+    "ridge, air + weather": {
+      "mae": 12.27953338520796,
+      "limit_days": 384,
+      "caught": 209,
+      "false_alarms": 170,
+      "gain_vs_today": {
+        "mean": 0.4063484748674479,
+        "low": -0.15846036193093935,
+        "high": 1.0706281512066875
+      }
+    }
+  }
+}
